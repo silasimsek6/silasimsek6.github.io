@@ -17,7 +17,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
-| 2 | Functions & Arrays | C++ functions working on arrays | [view](https://github.com/silasimsek6/silasimsek6.github.io/tree/main/labs/lab02-functions-arrays) |
+| 2 | Functions & Arrays | C++ functions working on arrays | [view](https://github.com/silasimsek6/silasimsek6.github.io/tree/main/lab02-functions-arrays) |
 | 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/silasimsek6/silasimsek6.github.io/tree/main/labs/lab03-complexity-analysis) |
 | 4 | Array List | A dynamic array list: insert, remove, search | [view](https://github.com/silasimsek6/silasimsek6.github.io/tree/main/labs/lab04-array-list) |
 | 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/silasimsek6/silasimsek6.github.io/tree/main/labs/lab05-linked-list) |
