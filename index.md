@@ -1,6 +1,5 @@
 ---
 title: Zeynep Sıla Şimşek
-permalink: /
 ---
 
 # Hi, I'm Zeynep Sıla Şimşek👋
